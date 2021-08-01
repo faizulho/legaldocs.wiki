@@ -1,4 +1,4 @@
-<h2>End-User License Agreement (EULA) of <span class="app_name">Apps by MELVINHGF.NET : Your Online Solutions Provider.</span></h2>
+<h2>End-User License Agreement (EULA) of <span class="app_name">Apps and Softwares by MELVINHGF.NET : Your Online Solutions Provider</span></h2>
 
 <p>This End-User License Agreement ("EULA") is a legal agreement between you and <span class="company_name">MELVINHGF.NET: Your Online Solutions Provider</span>.</p>
 
