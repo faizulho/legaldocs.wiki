@@ -13,7 +13,7 @@
 <p><strong>Company</strong> (referred to as either &quot;the Company&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot; in this Agreement) refers to MELVINHGF.NET: Your Online Solutions Provider, 22 Sin Ming Lane #06-76 Singapore 573969.</p>
 </li>
 <li>
-<p><strong>Goods</strong> refer to the items offered for sale on the Service.</p>
+<p><strong>Goods</strong> refer to the items and services offered for sale on the Service. They can be physical goods or digital goods.</p>
 </li>
 <li>
 <p><strong>Orders</strong> mean a request by You to purchase Goods from Us.</p>
