@@ -11,7 +11,7 @@ The following definitions shall have the same meaning regardless of whether they
 <li><strong>Service</strong> refers to the Website or the Application or both of MELVINHGF.NET: Your Online Solutions Provider or its subsidiaries.</li>
 <li><strong>You</strong> means the individual accessing the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable.</li>
 <li><strong>Website</strong> refers to MELVINHGF.NET: Your Online Solutions Provider, accessible from <a href="https://melvinhgf.business.site" rel="external nofollow noopener" target="_blank">https://melvinhgf.business.site</a> or its other official websites, including its subsidiaries'.</li>
-<li><strong>Application</strong> means the software program and/or apps provided by the Company downloaded by You on any electronic device whose copyright is under MELVINHGF.NET: Your Online Solutions Provider.</li>
+<li><strong>Application</strong> means the software program and apps provided by the Company downloaded by You on any electronic device whose copyright is under MELVINHGF.NET: Your Online Solutions Provider, its subsidiaries, appointed agents and persons.</li>
 </ul>
 <h2>Disclaimer</h2>
 <p>The information contained on the Service is for general information purposes only.</p>
